@@ -34,12 +34,13 @@
 
 - [全面需求檢核報告](docs/REVIEW.md)：自 2026-11-09 起的全部需求、對應改善與驗證結果
 - [版本紀錄](CHANGELOG.md)
-- 目前版本：**v58**（2026-12-07）
+- 目前版本：**v59**（2026-12-07）
 
 ## 檔案結構
 
 ```
 index.html                 網站本體（單一檔案；three.js r147 由 jsDelivr 載入，網頁字型由 Google Fonts 載入）
+chars/workers.json          3D 工地人物模型（工地載入後才下載；來源見 THIRD-PARTY-NOTICES.md）
 fonts/                     Word／PDF 文件產生用字型（Roboto、Noto Sans TC）及授權
 docs/REVIEW.md             全面需求檢核報告
 CHANGELOG.md               版本紀錄

@@ -33,6 +33,19 @@ https://github.com/pmndrs/assets
 Mean orbital elements after E. M. Standish, JPL Solar System Dynamics, "Approximate Positions of the Planets".
 https://ssd.jpl.nasa.gov/planets/approx_pos.html
 
+## People of the 3D jobsite — chars/workers.json
+
+### Bodies, skin, garments, eyes and brows — MakeHuman and MPFB2
+Body shapes (base mesh and shape targets), the game_engine skeleton and its skin weights, skin textures, the garment and boot meshes and textures, the eye
+and eyebrow assets: from the data files of MakeHuman and MPFB2 (makehumancommunity.org), released under CC0 1.0 Universal (public domain dedication).
+Assembled, recoloured and dressed for the site (high-visibility clothing, retroreflective tape, gloves, logo) by Synercon International LTD. with its own tools;
+no program code of MakeHuman or MPFB2 is used.
+https://github.com/makehumancommunity/mpfb2 · https://github.com/makehumancommunity/makehuman
+
+### Walking motion — CMU Graphics Lab Motion Capture Database
+The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.
+http://mocap.cs.cmu.edu/
+
 ## Fonts in fonts/ (used to generate Word and PDF documents)
 
 - Roboto — Copyright 2011 Google Inc. Licensed under the Apache License, Version 2.0 (`fonts/LICENSE-Roboto-Apache-2.0.txt`).
